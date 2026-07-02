@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Статьи о брутализме | Железобетонный конструктив</title>
+    <meta name="description"
+        content="Коллекция статей о брутализме: история, философия, архитекторы, влияние на городскую среду. Скандинавский брутализм, женщины-архитекторы, Ле Корбюзье и другие темы.">
+    <meta name="keywords"
+        content="статьи о брутализме, история брутализма, архитектура бетона, скандинавский брутализм, Ле Корбюзье, женщины архитекторы, философия архитектуры, брутализм в Европе">
+    <meta name="author" content="Железобетонный конструктив">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://jbk-brutal.ru/articles.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jbk-brutal.ru/articles.html">
+    <meta property="og:title" content="Статьи о брутализме | Архив бетонной архитектуры">
+    <meta property="og:description"
+        content="Коллекция статей о брутализме: история, философия, архитекторы, влияние на городскую среду. Скандинавский брутализм, женщины-архитекторы, Ле Корбюзье и другие темы.">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image" content="https://jbk-brutal.ru/images/hero.webp">
+    <meta property="og:site_name" content="Железобетонный конструктив">
+    <meta property="og:locale" content="ru_RU">
+
+    <link rel="icon" href="images/favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style_articles.css">
+
+
+    <link rel="preload" as="font" href="fonts/SouthGhetto.woff2" type="font/woff2" crossorigin>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Статьи о брутализме",
+        "description": "Коллекция статей о брутализме: история, философия, архитекторы, влияние на городскую среду.",
+        "url": "https://jbk-brutal.ru/articles.html",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "Железобетонный конструктив",
+            "url": "https://jbk-brutal.ru"
+        }
+    }
+    </script>
+</head>
+
+<body>
+    <header class="brutal-header" id="mainHeader">
+        <div class="header-container container">
+            <a href="index.html" class="logo-wrapper">
+                <img class="header-logo" src="images/favicon.svg" alt="Логотип Железобетонный конструктив">
+                <div class="site-title">Железобетонный<br>конструктив</div>
+            </a>
+
+            <!-- Бургер-меню для мобильных -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="brutal-nav" id="mainNav">
+                <a href="index.html" class="nav-slab">Главная</a>
+                <a href="articles.html" class="nav-slab active">Статьи</a>
+                <a href="about.html" class="nav-slab">Контакты</a>
+                <!-- <a href="#" class="nav-slab support-link">Поддержать проект</a> -->
+            </nav>
+        </div>
+    </header>
+
+    <!-- Панель поиска и фильтров -->
+
+    <main>
+        <section class="articles-controls">
+            <div class="container">
+                <div class="controls-grid">
+                    <!-- Поиск -->
+                    <div class="search-container">
+                        <div class="search-box">
+                            <i class="fas fa-search"></i>
+                            <input type="text" id="searchInput" placeholder="Поиск по статьям..." class="search-input">
+                            <button class="search-clear" id="searchClear">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Фильтры -->
+                    <div class="filters-container">
+                        <button class="filter-button" id="filterToggle">
+                            <i class="fas fa-filter"></i>
+                            <span>Фильтры</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+
+                        <!-- Выпадающее меню фильтров -->
+                        <div class="filters-dropdown" id="filtersDropdown">
+                            <div class="filters-header">
+                                <h3>Категории</h3>
+                                <button class="filters-close" id="filtersClose">
+                                    <i class="fas fa-times"></i>
+                                </button>
+                            </div>
+
+                            <div class="filter-categories">
+                                <!-- Базовые категории -->
+                                <label class="filter-checkbox">
+                                    <input type="checkbox" name="category" value="history">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="filter-label">История</span>
+                                </label>
+
+                                <label class="filter-checkbox">
+                                    <input type="checkbox" name="category" value="philosophy">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="filter-label">Философия</span>
+                                </label>
+
+                                <label class="filter-checkbox">
+                                    <input type="checkbox" name="category" value="culture">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="filter-label">Культура</span>
+                                </label>
+
+                                <label class="filter-checkbox">
+                                    <input type="checkbox" name="category" value="architecture">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="filter-label">Архитектура</span>
+                                </label>
+
+                                <!-- Региональные категории -->
+                                <label class="filter-checkbox">
+                                    <input type="checkbox" name="category" value="europe">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="filter-label">Европа</span>
+                                </label>
+
+                                <label class="filter-checkbox">
+                                    <input type="checkbox" name="category" value="asia">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="filter-label">Азия</span>
+                                </label>
+
+                                <label class="filter-checkbox">
+                                    <input type="checkbox" name="category" value="south-america">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="filter-label">Южная Америка</span>
+                                </label>
+
+                                <label class="filter-checkbox">
+                                    <input type="checkbox" name="category" value="balkans">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="filter-label">Балканы</span>
+                                </label>
+                                <label class="filter-checkbox">
+                                    <input type="checkbox" name="category" value="africa">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="filter-label">Африка</span>
+                                </label>
+                            </div>
+
+                            <div class="filters-actions">
+                                <button class="filters-apply" id="filtersApply">
+                                    Применить фильтры
+                                </button>
+                                <button class="filters-reset" id="filtersReset">
+                                    Сбросить
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Активные фильтры -->
+                <div class="active-filters" id="activeFilters">
+                    <div class="active-filters-title">Активные фильтры:</div>
+                    <div class="filter-tags" id="filterTags">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Сетка статей -->
+
+        <section class="articles-grid-section">
+            <div class="container">
+                <div class="articles-grid" id="articlesGrid">
+
+                    <article class="article-card" data-categories="architecture history soviet">
+                        <div class="article-card-image">
+                            <img src="images/articles/Chakhava/article-preview.webp"
+                                alt="Георгий Чахава — человек, построивший одно из самых необычных административных зданий XX века" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">16</span>
+                                <span class="date-month">Июн</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Георгий Чахава: человек, построивший одно из самых необычных
+                                административных зданий XX века</h3>
+                            <p class="article-card-excerpt">
+                                История архитектора, создавшего легендарное здание Министерства автомобильных дорог
+                                Грузинской ССР — сегодня Bank of Georgia Headquarters.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    14 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category architecture">Архитектура</span>
+                                <span class="article-category history">История</span>
+                                <span class="article-category soviet">СССР</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/chakhava.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="article-card" data-categories="history architecture philosophy europe">
+                        <div class="article-card-image">
+                            <img src="images/articles/Smithsons/article-preview.webp"
+                                alt="Элисон и Питер Смитсоны — как семейная пара изменила лицо британской архитектуры" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">08</span>
+                                <span class="date-month">Июн</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Элисон и Питер Смитсоны: как семейная пара изменила лицо
+                                британской архитектуры</h3>
+                            <p class="article-card-excerpt">
+                                История двух людей, которые сделали честность материалом, а повседневность —
+                                архитектурной
+                                идеей. О основоположниках «нового брутализма» и их наследии.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    15 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category history">История</span>
+                                <span class="article-category architecture">Архитектура</span>
+                                <span class="article-category philosophy">Философия</span>
+                                <span class="article-category europe">Европа</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/smithsons.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="article-card" data-categories="philosophy history architecture">
+                        <div class="article-card-image">
+                            <img src="images/articles/Concrete-Utopia/article-preview.webp"
+                                alt="Утопия из бетона: почему архитекторы верили, что форма может изменить общество" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">01</span>
+                                <span class="date-month">Июн</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Утопия из бетона: почему архитекторы верили, что форма может
+                                изменить общество</h3>
+                            <p class="article-card-excerpt">
+                                О времени, когда архитектура считалась инструментом социальных перемен. Как брутализм
+                                стал
+                                материальным воплощением веры в лучшее будущее.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    15 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category philosophy">Философия</span>
+                                <span class="article-category history">История</span>
+                                <span class="article-category architecture">Архитектура</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/concrete-utopia.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="article-card" data-categories="history culture soviet balkans">
+                        <div class="article-card-image">
+                            <img src="images/articles/Internet-Brutalism/article-preview.webp"
+                                alt="Как интернет романтизировал советский и восточноевропейский брутализм" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">25</span>
+                                <span class="date-month">Май</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Как интернет романтизировал советский и восточноевропейский
+                                брутализм</h3>
+                            <p class="article-card-excerpt">
+                                Почему бетонные здания, которые еще недавно считались символом серости, вдруг стали
+                                эстетикой. Интернет-романтизация советского модернизма.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    16 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category history">История</span>
+                                <span class="article-category culture">Культура</span>
+                                <span class="article-category soviet">СССР</span>
+                                <span class="article-category balkans">Балканы</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/internet-brutalism.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="article-card" data-categories="architecture philosophy culture europe">
+                        <div class="article-card-image">
+                            <img src="images/articles/New-Brutalism/article-preview.webp"
+                                alt="Новый брутализм XXI века — тот же стиль или уже совсем другая философия?" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">18</span>
+                                <span class="date-month">Май</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Новый брутализм XXI века — тот же стиль или уже совсем другая
+                                философия?</h3>
+                            <p class="article-card-excerpt">
+                                Почему бетон снова стал модным, но уже говорит на другом языке. Сравнение исторического
+                                брутализма и его современных интерпретаций.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    14 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category architecture">Архитектура</span>
+                                <span class="article-category philosophy">Философия</span>
+                                <span class="article-category culture">Культура</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/new-brutalism.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="article-card" data-categories="history philosophy">
+                        <div class="article-card-image">
+                            <img src="images/articles/Brutalism-Socialism-Capitalism/article-preview.webp"
+                                alt="Брутализм между социализмом и капитализмом" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">11</span>
+                                <span class="date-month">Май</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Брутализм между социализмом и капитализмом</h3>
+                            <p class="article-card-excerpt">
+                                Как один архитектурный стиль оказался по обе стороны идеологической границы. Брутализм в
+                                СССР, Восточной Европе, Великобритании, США и Японии.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    12 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category history">История</span>
+                                <span class="article-category philosophy">Философия</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/brutalism-socialism-capitalism.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="article-card" data-categories="architecture culture philosophy">
+                        <div class="article-card-image">
+                            <img src="images/articles/Brutalist-Universities/article-preview.webp"
+                                alt="Университеты как крепости знания: почему кампусы полюбили бетон" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">04</span>
+                                <span class="date-month">Май</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Университеты как крепости знания: почему кампусы полюбили
+                                бетон
+                            </h3>
+                            <p class="article-card-excerpt">
+                                О пространстве, в котором учёба становится почти физическим опытом. Бруталистские
+                                кампусы
+                                University of East Anglia, Robarts Library и другие.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    15 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category architecture">Архитектура</span>
+                                <span class="article-category culture">Культура</span>
+                                <span class="article-category philosophy">Философия</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/brutalist-universities.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="article-card" data-categories="culture philosophy">
+                        <div class="article-card-image">
+                            <img src="images/articles/Government-Brutalism/article-preview.webp"
+                                alt="Брутализм в правительственных зданиях: язык власти" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">27</span>
+                                <span class="date-month">Апр</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Брутализм в правительственных зданиях: язык власти</h3>
+                            <p class="article-card-excerpt">
+                                Почему государства так часто выбирали бетон, когда хотели говорить серьёзно. Boston City
+                                Hall, Palace of Assembly Chandigarh и другие символы власти.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    14 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category culture">Культура</span>
+                                <span class="article-category philosophy">Философия</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/government-brutalism.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="article-card" data-categories="history philosophy africa">
+                        <div class="article-card-image">
+                            <img src="images/articles/African-Brutalism/article-preview.webp"
+                                alt="Африканские интерпретации брутализма в эпоху деколонизации" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">20</span>
+                                <span class="date-month">Апр</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Африканские интерпретации брутализма в эпоху деколонизации
+                            </h3>
+                            <p class="article-card-excerpt">
+                                Когда бетон становится языком независимости. Как архитектура африканских стран после
+                                деколонизации создавала новый визуальный язык государства.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    16 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category history">История</span>
+                                <span class="article-category philosophy">Философия</span>
+                                <span class="article-category africa">Африка</span>
+
+                            </div>
+                        </div>
+
+                        <a href="articles/african-brutalism.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="article-card" data-categories="architecture culture philosophy">
+                        <div class="article-card-image">
+                            <img src="images/articles/Brutalist-Libraries/article-preview.webp"
+                                alt="Самые впечатляющие бруталистские библиотеки мира" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">13</span>
+                                <span class="date-month">Апр</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Самые впечатляющие бруталистские библиотеки мира</h3>
+                            <p class="article-card-excerpt">
+                                Когда бетон становится хранилищем знаний, а тишина — частью архитектуры. Geisel Library,
+                                Robarts Library и другие шедевры.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    15 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category architecture">Архитектура</span>
+                                <span class="article-category culture">Культура</span>
+                                <span class="article-category philosophy">Философия</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/brutalist-libraries.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="article-card" data-categories="philosophy culture">
+                        <div class="article-card-image">
+                            <img src="images/articles/Brutalism-Existentialism/article-preview.webp"
+                                alt="Брутализм и экзистенциализм — бетон как философия послевоенной тревоги" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">06</span>
+                                <span class="date-month">Апр</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Брутализм и экзистенциализм — бетон как философия
+                                послевоенной
+                                тревоги</h3>
+                            <p class="article-card-excerpt">
+                                Почему бетонные здания XX века так часто выглядят как архитектурные вопросы без ответа.
+                                Связь брутализма с философией экзистенциализма.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    17 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category philosophy">Философия</span>
+                                <span class="article-category culture">Культура</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/brutalism-existentialism.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="article-card" data-categories="philosophy culture balkans">
+                        <div class="article-card-image">
+                            <img src="images/articles/Balkan-Brutalism/article-preview.webp"
+                                alt="Балканский брутализм и монументальность памяти" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">30</span>
+                                <span class="date-month">Мар</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Балканский брутализм и монументальность памяти</h3>
+                            <p class="article-card-excerpt">
+                                Когда бетон становится способом помнить. Балканские мемориалы бывшей Югославии —
+                                архитектура, которая превращает память в физический опыт.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    16 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category philosophy">Философия</span>
+                                <span class="article-category culture">Культура</span>
+                                <span class="article-category balkans">Балканы</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/balkan-brutalism.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="article-card" data-categories="history philosophy asia">
+                        <div class="article-card-image">
+                            <img src="images/articles/Japanese-Brutalism/article-preview.webp"
+                                alt="Японский брутализм — минимализм и бетон в диалоге с природой" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">23</span>
+                                <span class="date-month">Мар</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Японский брутализм — минимализм и бетон в диалоге с природой
+                            </h3>
+                            <p class="article-card-excerpt">
+                                Когда пустота становится таким же материалом, как бетон. Тадао Андо, Кензо Танге, свет,
+                                тишина и минимализм в японской бетонной архитектуре.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    14 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category history">История</span>
+                                <span class="article-category philosophy">Философия</span>
+                                <span class="article-category asia">Азия</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/japanese-brutalism.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="article-card" data-categories="history architecture philosophy south-america">
+                        <div class="article-card-image">
+                            <img src="images/articles/Latin-American-Brutalism/article-preview.webp"
+                                alt="Брутализм в Латинской Америке — масштаб и пластика" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">16</span>
+                                <span class="date-month">Мар</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Брутализм в Латинской Америке — масштаб и пластика</h3>
+                            <p class="article-card-excerpt">
+                                Когда бетон перестает быть тяжелым и начинает двигаться. Как латиноамериканские
+                                архитекторы
+                                превратили брутализм в пластическое искусство.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    9 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category history">История</span>
+                                <span class="article-category architecture">Архитектура</span>
+                                <span class="article-category philosophy">Философия</span>
+                                <span class="article-category south-america">Южная Америка</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/latin-american-brutalism.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+
+                    <article class="article-card" data-categories="philosophy architecture">
+                        <div class="article-card-image">
+                            <img src="images/articles/Soft-Brutalism/article-preview.webp"
+                                alt="Мягкий брутализм — когда бетон учится быть тёплым" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">09</span>
+                                <span class="date-month">Мар</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">«Мягкий брутализм» — когда бетон учится быть тёплым</h3>
+                            <p class="article-card-excerpt">
+                                Современные интерпретации брутализма с деревом, зеленью и светом. Как бетон становится
+                                уютным, сохраняя честность материала.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    15 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category philosophy">Философия</span>
+                                <span class="article-category architecture">Архитектура</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/soft-brutalism.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="article-card" data-categories="philosophy history europe">
+                        <div class="article-card-image">
+                            <img src="images/articles/Brutalism-Behavior/article-preview.webp"
+                                alt="Как брутализм влияет на поведение людей в городе" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">03</span>
+                                <span class="date-month">Мар</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Как брутализм влияет на поведение людей в городе</h3>
+                            <p class="article-card-excerpt">
+                                Масштаб, свет, материалы — и то, как мы начинаем двигаться иначе. Как архитектура
+                                управляет
+                                телом и настроением.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    16 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category history">История</span>
+                                <span class="article-category philosophy">Философия</span>
+                                <span class="article-category europe">Европа</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/brutalism-behavior.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+
+                    <article class="article-card" data-categories="history philosophy europe">
+                        <div class="article-card-image">
+                            <img src="images/articles/Scandinavian-Brutalism/article-preview.webp"
+                                alt="Скандинавский гуманистический брутализм" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">23</span>
+                                <span class="date-month">Фев</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Скандинавский «гуманистический» брутализм</h3>
+                            <p class="article-card-excerpt">
+                                Почему на севере Европы брутализм стал не символом давления, а архитектурой комфорта и
+                                света.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    18 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category history">История</span>
+                                <span class="article-category philosophy">Философия</span>
+                                <span class="article-category europe">Европа</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/scandinavian-brutalism.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+
+                    <article class="article-card" data-categories="culture philosophy">
+                        <div class="article-card-image">
+                            <img src="images/articles/Brutalism-and-depression/article-preview.webp"
+                                alt="Брутализм и депрессия: правда ли эта архитектура «давит»?" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">15</span>
+                                <span class="date-month">Фев</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Брутализм и депрессия: правда ли эта архитектура «давит»?
+                            </h3>
+                            <p class="article-card-excerpt">
+                                Правда ли, что брутализм вызывает депрессию и «давит» на человека? Разбираем влияние
+                                бетонной архитектуры на психику, роль масштаба, света и городской среды без мифов и
+                                крайностей.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    10 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category culture">Культура</span>
+                                <span class="article-category philosophy">Философия</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/brutalism-and-depression.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="article-card" data-categories="history philosophy">
+                        <div class="article-card-image">
+                            <img src="images/articles/Women-Architects/article-preview.webp"
+                                alt="Женщины-архитекторы брутализма, о которых мало говорят" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">8</span>
+                                <span class="date-month">Фев</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Женщины-архитекторы брутализма, о которых мало говорят</h3>
+                            <p class="article-card-excerpt">
+                                Истории авторов, которые работали с бетоном, масштабом и социальной архитектурой - но
+                                остались в тени.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    20 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category history">История</span>
+                                <span class="article-category philosophy">Философия</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/women-architects.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+
+                    <article class="article-card" data-categories="history europe philosophy">
+                        <div class="article-card-image">
+                            <img src="images/articles/Le_Courbuiser/Article_Le_Corbuiser.webp"
+                                alt="Ле Корбюзье: от модернизма к брутализму" loading="lazy" decoding="async">
+                            <div class="article-card-date">
+                                <span class="date-day">31</span>
+                                <span class="date-month">Янв</span>
+                                <span class="date-year">2026</span>
+                            </div>
+                        </div>
+
+                        <div class="article-card-content">
+                            <h3 class="article-card-title">Ле Корбюзье: от модернизма к брутализму</h3>
+                            <p class="article-card-excerpt">
+                                Эволюция архитектурного языка одного из основоположников брутализма.
+                                Как послевоенный период изменил подход к форме и материалу.
+                            </p>
+
+                            <div class="article-card-meta">
+                                <div class="article-card-author">
+                                    <i class="fas fa-user"></i>
+                                    Иван Колыванов
+                                </div>
+                                <div class="article-card-readtime">
+                                    <i class="fas fa-clock"></i>
+                                    15 мин
+                                </div>
+                            </div>
+
+                            <div class="article-card-categories">
+                                <span class="article-category history">История</span>
+                                <span class="article-category europe">Европа</span>
+                                <span class="article-category philosophy">Философия</span>
+                            </div>
+                        </div>
+
+                        <a href="articles/le-corbusier.html" class="article-card-button">
+                            Читать статью
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </article>
+                </div>
+
+                <!-- Индикатор загрузки/пустого состояния -->
+                <div class="articles-empty" id="articlesEmpty">
+                    <div class="empty-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="empty-title">Статьи не найдены</h3>
+                    <p class="empty-text">Попробуйте изменить параметры поиска или фильтры</p>
+                    <button class="empty-button" id="resetAllFilters">
+                        Сбросить все фильтры
+                    </button>
+                </div>
+
+                <!-- Пагинация -->
+                <div class="articles-pagination">
+                    <button class="pagination-button prev" disabled>
+                        <i class="fas fa-chevron-left"></i>
+                        Назад
+                    </button>
+
+                    <div class="pagination-pages">
+                        <button class="pagination-page active">1</button>
+                        <button class="pagination-page">2</button>
+                        <button class="pagination-page">3</button>
+                        <span class="pagination-ellipsis">...</span>
+                        <button class="pagination-page">8</button>
+                    </div>
+
+                    <button class="pagination-button next">
+                        Вперед
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <!-- Футер -->
+    <footer class="brutalist-foundation">
+        <div class="footer-concrete-texture"></div>
+        <div class="footer-crack"></div>
+
+        <div class="foundation-content container">
+            <div class="foundation-monolith">
+                <div class="foundation-brand">
+                    <div class="foundation-logo-wrapper">
+                        <img class="foundation-logo" src="images/logo.webp" alt="Логотип">
+                        <div class="foundation-title">ЖЕЛЕЗОБЕТОННЫЙ<br>КОНСТРУКТИВ</div>
+                    </div>
+
+                    <div class="foundation-subtitle">
+                        Архив бетонной архитектуры. Документация утопических проектов и социальных идеалов.
+                    </div>
+
+                    <!-- <div class="foundation-cta">
+                        <button class="support-button" id="supportBtn">
+                            <i class="fas fa-hammer"></i>
+                            Поддержать проект
+                        </button>
+                    </div> -->
+                </div>
+
+                <div class="foundation-navigation">
+                    <div class="nav-column">
+                        <div class="nav-column-title">Навигация</div>
+                        <a href="index.html" class="foundation-link">Главная</a>
+                        <a href="articles.html" class="foundation-link">Статьи</a>
+                        <a href="about.html" class="foundation-link">Контакты</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="foundation-base">
+                <div class="copyright">
+                    © 2026 <strong>ЖЕЛЕЗОБЕТОННЫЙ КОНСТРУКТИВ</strong>
+                    Все права защищены
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/articles_script.js" defer></script>
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+        (function (m, e, t, r, i, k, a) {
+            m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+            m[i].l = 1 * new Date();
+            for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+            k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+        })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=106994868', 'ym');
+
+        ym(106994868, 'init', { ssr: true, webvisor: true, clickmap: true, ecommerce: "dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce: true, trackLinks: true });
+    </script>
+    <noscript>
+        <div><img src="https://mc.yandex.ru/watch/106994868" style="position:absolute; left:-9999px;" alt="" /></div>
+    </noscript>
+    <!-- /Yandex.Metrika counter -->
+</body>
+
+</html>
